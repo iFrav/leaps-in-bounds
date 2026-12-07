@@ -1,0 +1,15 @@
+module
+
+public import LeapsInBounds.Proofs.BookRamsey711.Fit
+
+/-! Histogram 222: degrees 15:1,17:25,18:11. Generated from the certificate data. -/
+
+@[expose] public section
+
+namespace LeapsInBounds.Proofs.BookRamsey711
+
+def cert222 : Cert := (.leaf [(.rho 0, 1000), (.rho 2, 709), (.wedge 0 1 0 1 1, -65), (.wedge 0 1 0 2 0, -56), (.wedge 0 1 1 2 0, 22), (.wedge 0 2 1 1 0, 255), (.wedge 0 2 1 2 1, 312), (.wedge 1 0 0 1 0, 398), (.wedge 1 0 1 1 0, -446), (.wedge 1 0 0 2 0, -546), (.wedge 1 0 0 2 1, 56), (.wedge 1 0 1 2 0, 412), (.wedge 1 0 1 2 1, -397), (.wedge 1 1 0 1 0, -2), (.wedge 1 1 0 1 1, -2), (.wedge 1 1 1 1 0, -2), (.wedge 1 1 1 1 1, -2), (.wedge 1 2 0 2 1, -47), (.wedge 1 2 1 2 0, -253), (.wedge 1 2 1 2 1, 409), (.wedge 2 0 0 1 0, 708), (.wedge 2 0 1 1 0, -546), (.wedge 2 0 1 2 1, -300), (.wedge 2 1 0 1 0, 12), (.wedge 2 1 0 1 1, 12), (.wedge 2 1 1 1 0, 12), (.wedge 2 1 1 1 1, 12), (.wedge 2 1 1 2 0, -133), (.wedge 2 2 0 0 0, -292), (.wedge 2 2 0 0 1, 276), (.wedge 2 2 1 0 0, 47), (.wedge 2 2 1 1 0, 47), (.wedge 2 2 1 2 0, -386), (.wedge 2 2 1 2 1, 409), (.page 0 1 0 0 0, -398), (.page 0 1 0 1 0, 546), (.page 0 1 0 1 1, -56), (.page 0 1 1 0 0, -434), (.page 0 1 1 0 1, 120), (.page 0 1 1 1 0, 446), (.page 0 2 0 1 0, -291), (.page 0 2 0 1 1, 255), (.page 0 2 1 0 0, 291), (.page 0 2 1 0 1, -255), (.page 0 2 1 1 0, -312), (.page 0 2 1 1 1, 397), (.page 2 0 0 0 0, 292), (.page 2 0 0 0 1, -417), (.page 2 2 0 0 1, 47), (.page 2 2 0 1 0, 386), (.page 2 2 0 1 1, -276), (.page 2 2 1 0 0, -47), (.page 2 2 1 1 0, 253), (.page 2 2 1 1 1, -409), (.triples 1 1 1, -2), (.triples 2 1 1, 12), (.ysym2 0 1 1 0 1 0, 880), (.ysym1 0 1 1 1 0 0, 446), (.ysym2 0 1 1 1 0 1, 120), (.ysym1 0 1 1 1 1 0, 446), (.ysym1 0 1 2 0 0 0, 546), (.ysym1 0 1 2 0 1 0, 546), (.ysym1 0 1 2 1 0 1, 397), (.ysym2 0 1 2 1 1 0, 858), (.ysym1 0 1 2 1 1 1, 397), (.ysym2 0 2 1 0 0 0, 1000), (.ysym2 0 2 1 0 1 1, 255), (.ysym1 0 2 1 1 0 0, 546), (.ysym1 0 2 1 1 1 0, 546), (.ysym2 0 2 1 1 1 1, 397), (.ysym2 0 2 2 0 1 1, 255), (.ysym2 0 2 2 1 0 0, 291), (.ysym1 0 2 2 1 1 1, 709), (.ysym1 1 0 1 0 0 0, 398), (.ysym1 1 0 1 0 0 1, 398), (.ysym1 1 0 2 0 1 0, 56), (.ysym1 1 0 2 0 1 1, 56), (.ysym1 1 0 2 1 0 0, 412), (.ysym1 1 0 2 1 0 1, 412), (.ysym1 1 2 2 1 1 0, 409), (.ysym1 1 2 2 1 1 1, 409), (.ysym1 2 0 1 0 0 0, 1000), (.ysym1 2 0 1 0 0 1, 291), (.ysym2 2 0 2 0 0 0, 292), (.ysym2 2 0 2 1 1 1, 409), (.ysym1 2 1 2 0 0 1, 47), (.ysym1 2 1 2 0 1 1, 47), (.ysym1 2 1 2 1 0 0, 253), (.ysym2 2 1 2 1 0 1, 276), (.ysym1 2 1 2 1 1 0, 253), (.ysym2 2 1 2 1 1 1, 409), (.ysym2 2 2 0 0 0 1, 417), (.ysym1 2 2 0 0 1 0, 662), (.ysym1 2 2 0 1 0 1, 47), (.ysym2 2 2 0 1 1 0, 300), (.ysym2 2 2 1 0 0 1, 47), (.ysym2 2 2 1 0 1 0, 386), (.ysym2 2 2 1 1 0 1, 47), (.ysym2 2 2 1 1 1 0, 253), (.ysym1 2 2 2 0 0 1, 47), (.ysym2 2 2 2 0 1 0, 433), (.ysym2 2 2 2 1 0 1, 276), (.ysym1 2 2 2 1 1 0, 662)])
+
+theorem no222 : NoHist [0, 1, 0, 25, 11, 0, 0] := noHist_of_cert [0, 1, 0, 25, 11, 0, 0] (c := cert222) (by decide +kernel)
+
+end LeapsInBounds.Proofs.BookRamsey711
