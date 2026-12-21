@@ -1,0 +1,124 @@
+module
+
+public import LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K14.C002
+
+@[expose] public section
+
+namespace LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K14.C002F0
+open LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk Rows LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K14.C002
+
+theorem q21_0 : Pc.ok x21 pz21_0 = true := by decide +kernel
+theorem q21_1 : Pc.ok x21 pz21_1 = true := by decide +kernel
+theorem q21_2 : Pc.ok x21 pz21_2 = true := by decide +kernel
+theorem q21_3 : Pc.ok x21 pz21_3 = true := by decide +kernel
+theorem q21_4 : Pc.ok x21 pz21_4 = true := by decide +kernel
+theorem q21_5 : Pc.ok x21 pz21_5 = true := by decide +kernel
+theorem q21_6 : Pc.ok x21 pz21_6 = true := by decide +kernel
+theorem q21_7 : Pc.ok x21 pz21_7 = true := by decide +kernel
+theorem q27_0 : Pc.ok x27 pz27_0 = true := by decide +kernel
+theorem q27_1 : Pc.ok x27 pz27_1 = true := by decide +kernel
+theorem q27_2 : Pc.ok x27 pz27_2 = true := by decide +kernel
+theorem q30_0 : Pc.ok x30 pz30_0 = true := by decide +kernel
+theorem q30_1 : Pc.ok x30 pz30_1 = true := by decide +kernel
+theorem q30_2 : Pc.ok x30 pz30_2 = true := by decide +kernel
+theorem q30_3 : Pc.ok x30 pz30_3 = true := by decide +kernel
+theorem q30_4 : Pc.ok x30 pz30_4 = true := by decide +kernel
+theorem q30_5 : Pc.ok x30 pz30_5 = true := by decide +kernel
+theorem q30_6 : Pc.ok x30 pz30_6 = true := by decide +kernel
+theorem q30_7 : Pc.ok x30 pz30_7 = true := by decide +kernel
+theorem q30_8 : Pc.ok x30 pz30_8 = true := by decide +kernel
+theorem q30_9 : Pc.ok x30 pz30_9 = true := by decide +kernel
+theorem q30_10 : Pc.ok x30 pz30_10 = true := by decide +kernel
+theorem q30_11 : Pc.ok x30 pz30_11 = true := by decide +kernel
+theorem q30_12 : Pc.ok x30 pz30_12 = true := by decide +kernel
+theorem q30_13 : Pc.ok x30 pz30_13 = true := by decide +kernel
+theorem q30_14 : Pc.ok x30 pz30_14 = true := by decide +kernel
+theorem q30_15 : Pc.ok x30 pz30_15 = true := by decide +kernel
+theorem q30_16 : Pc.ok x30 pz30_16 = true := by decide +kernel
+theorem q30_17 : Pc.ok x30 pz30_17 = true := by decide +kernel
+theorem q30_18 : Pc.ok x30 pz30_18 = true := by decide +kernel
+theorem q30_19 : Pc.ok x30 pz30_19 = true := by decide +kernel
+theorem q30_20 : Pc.ok x30 pz30_20 = true := by decide +kernel
+theorem q30_21 : Pc.ok x30 pz30_21 = true := by decide +kernel
+theorem q30_22 : Pc.ok x30 pz30_22 = true := by decide +kernel
+theorem q30_23 : Pc.ok x30 pz30_23 = true := by decide +kernel
+theorem q30_24 : Pc.ok x30 pz30_24 = true := by decide +kernel
+theorem q30_25 : Pc.ok x30 pz30_25 = true := by decide +kernel
+theorem q30_26 : Pc.ok x30 pz30_26 = true := by decide +kernel
+theorem q30_27 : Pc.ok x30 pz30_27 = true := by decide +kernel
+theorem q30_28 : Pc.ok x30 pz30_28 = true := by decide +kernel
+theorem q30_29 : Pc.ok x30 pz30_29 = true := by decide +kernel
+theorem q30_30 : Pc.ok x30 pz30_30 = true := by decide +kernel
+theorem q30_31 : Pc.ok x30 pz30_31 = true := by decide +kernel
+theorem q30_32 : Pc.ok x30 pz30_32 = true := by decide +kernel
+theorem q30_33 : Pc.ok x30 pz30_33 = true := by decide +kernel
+theorem q30_34 : Pc.ok x30 pz30_34 = true := by decide +kernel
+theorem q30_35 : Pc.ok x30 pz30_35 = true := by decide +kernel
+theorem q30_36 : Pc.ok x30 pz30_36 = true := by decide +kernel
+theorem q30_37 : Pc.ok x30 pz30_37 = true := by decide +kernel
+theorem q30_38 : Pc.ok x30 pz30_38 = true := by decide +kernel
+theorem q30_39 : Pc.ok x30 pz30_39 = true := by decide +kernel
+theorem q30_40 : Pc.ok x30 pz30_40 = true := by decide +kernel
+theorem q30_41 : Pc.ok x30 pz30_41 = true := by decide +kernel
+theorem q30_42 : Pc.ok x30 pz30_42 = true := by decide +kernel
+theorem q30_43 : Pc.ok x30 pz30_43 = true := by decide +kernel
+theorem q30_44 : Pc.ok x30 pz30_44 = true := by decide +kernel
+theorem q30_45 : Pc.ok x30 pz30_45 = true := by decide +kernel
+theorem q30_46 : Pc.ok x30 pz30_46 = true := by decide +kernel
+theorem q30_47 : Pc.ok x30 pz30_47 = true := by decide +kernel
+theorem q30_48 : Pc.ok x30 pz30_48 = true := by decide +kernel
+theorem q30_49 : Pc.ok x30 pz30_49 = true := by decide +kernel
+theorem q30_50 : Pc.ok x30 pz30_50 = true := by decide +kernel
+theorem q30_51 : Pc.ok x30 pz30_51 = true := by decide +kernel
+theorem q30_52 : Pc.ok x30 pz30_52 = true := by decide +kernel
+theorem q30_53 : Pc.ok x30 pz30_53 = true := by decide +kernel
+theorem q30_54 : Pc.ok x30 pz30_54 = true := by decide +kernel
+theorem q30_55 : Pc.ok x30 pz30_55 = true := by decide +kernel
+theorem q30_56 : Pc.ok x30 pz30_56 = true := by decide +kernel
+theorem q30_57 : Pc.ok x30 pz30_57 = true := by decide +kernel
+theorem q30_58 : Pc.ok x30 pz30_58 = true := by decide +kernel
+theorem q30_59 : Pc.ok x30 pz30_59 = true := by decide +kernel
+theorem q30_60 : Pc.ok x30 pz30_60 = true := by decide +kernel
+theorem q30_61 : Pc.ok x30 pz30_61 = true := by decide +kernel
+theorem q30_62 : Pc.ok x30 pz30_62 = true := by decide +kernel
+theorem q30_63 : Pc.ok x30 pz30_63 = true := by decide +kernel
+theorem q30_64 : Pc.ok x30 pz30_64 = true := by decide +kernel
+theorem q30_65 : Pc.ok x30 pz30_65 = true := by decide +kernel
+theorem q30_66 : Pc.ok x30 pz30_66 = true := by decide +kernel
+theorem q30_67 : Pc.ok x30 pz30_67 = true := by decide +kernel
+theorem q30_68 : Pc.ok x30 pz30_68 = true := by decide +kernel
+theorem q30_69 : Pc.ok x30 pz30_69 = true := by decide +kernel
+theorem q30_70 : Pc.ok x30 pz30_70 = true := by decide +kernel
+theorem q30_71 : Pc.ok x30 pz30_71 = true := by decide +kernel
+theorem q30_72 : Pc.ok x30 pz30_72 = true := by decide +kernel
+theorem q30_73 : Pc.ok x30 pz30_73 = true := by decide +kernel
+theorem q30_74 : Pc.ok x30 pz30_74 = true := by decide +kernel
+theorem q30_75 : Pc.ok x30 pz30_75 = true := by decide +kernel
+theorem q30_76 : Pc.ok x30 pz30_76 = true := by decide +kernel
+theorem q35_0 : Pc.ok x35 pz35_0 = true := by decide +kernel
+theorem q35_1 : Pc.ok x35 pz35_1 = true := by decide +kernel
+theorem q35_2 : Pc.ok x35 pz35_2 = true := by decide +kernel
+theorem q35_3 : Pc.ok x35 pz35_3 = true := by decide +kernel
+theorem q35_4 : Pc.ok x35 pz35_4 = true := by decide +kernel
+theorem q35_5 : Pc.ok x35 pz35_5 = true := by decide +kernel
+theorem q35_6 : Pc.ok x35 pz35_6 = true := by decide +kernel
+theorem q35_7 : Pc.ok x35 pz35_7 = true := by decide +kernel
+theorem q35_8 : Pc.ok x35 pz35_8 = true := by decide +kernel
+theorem q35_9 : Pc.ok x35 pz35_9 = true := by decide +kernel
+theorem q35_10 : Pc.ok x35 pz35_10 = true := by decide +kernel
+theorem q35_11 : Pc.ok x35 pz35_11 = true := by decide +kernel
+theorem q35_12 : Pc.ok x35 pz35_12 = true := by decide +kernel
+theorem q35_13 : Pc.ok x35 pz35_13 = true := by decide +kernel
+theorem q35_14 : Pc.ok x35 pz35_14 = true := by decide +kernel
+theorem q35_15 : Pc.ok x35 pz35_15 = true := by decide +kernel
+theorem q35_16 : Pc.ok x35 pz35_16 = true := by decide +kernel
+theorem q35_17 : Pc.ok x35 pz35_17 = true := by decide +kernel
+theorem q35_18 : Pc.ok x35 pz35_18 = true := by decide +kernel
+theorem q35_19 : Pc.ok x35 pz35_19 = true := by decide +kernel
+theorem q35_20 : Pc.ok x35 pz35_20 = true := by decide +kernel
+theorem q35_21 : Pc.ok x35 pz35_21 = true := by decide +kernel
+theorem q35_22 : Pc.ok x35 pz35_22 = true := by decide +kernel
+theorem q35_23 : Pc.ok x35 pz35_23 = true := by decide +kernel
+theorem q35_24 : Pc.ok x35 pz35_24 = true := by decide +kernel
+
+end LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K14.C002F0

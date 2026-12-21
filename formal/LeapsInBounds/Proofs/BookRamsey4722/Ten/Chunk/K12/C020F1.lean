@@ -1,0 +1,23 @@
+module
+
+public import LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K12.C020
+
+@[expose] public section
+
+namespace LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K12.C020F1
+open LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk Rows LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K12.C020
+
+theorem p1_4_0 : starP (Pc.dat x1 pz1_4) (1035448279845189639591612411776055, 1042608025032080869350431653828639) = true := by decide +kernel
+theorem p1_5_0 : starP (Pc.dat x1 pz1_5) (1228071537253172912323393179790551, 1042608140663845207512815040927775) = true := by decide +kernel
+theorem p1_5_1 : starP (Pc.dat x1 pz1_5) (1238272182453575205490433983745223, 1042608140692031844958323507927071) = true := by decide +kernel
+theorem p1_5_2 : starP (Pc.dat x1 pz1_5) (1228140861829259762858612439092439, 1042608140692031832454161880782879) = true := by decide +kernel
+theorem p1_5_3 : starP (Pc.dat x1 pz1_5) (1228101218799896090698907728915671, 1042608140663854430953021616625695) = true := by decide +kernel
+theorem p1_5_4 : starP (Pc.dat x1 pz1_5) (1167313459467850338866985824324823, 1042608140626084158314350229002271) = true := by decide +kernel
+theorem p1_8_0 : starP (Pc.dat x1 pz1_8) (913694381786915003831539643657271, 1042292504497851536706552967665695) = true := by decide +kernel
+theorem p1_8_1 : starP (Pc.dat x1 pz1_8) (903582819883974274570694153178159, 1042292504488420406007441038186527) = true := by decide +kernel
+theorem p1_8_2 : starP (Pc.dat x1 pz1_8) (1238212606655297727298499874336039, 1042529260520924748820045259282463) = true := by decide +kernel
+theorem p1_8_3 : starP (Pc.dat x1 pz1_8) (1238242288202020905673971490589991, 1042529260520933756017152516626463) = true := by decide +kernel
+theorem p1_9_0 : starP (Pc.dat x1 pz1_9) (1070912563714381246393581999004887, 1042607992872671834013918009694239) = true := by decide +kernel
+theorem p1_9_1 : starP (Pc.dat x1 pz1_9) (1081083324296755452768190018460943, 1042529103692900589029432623044639) = true := by decide +kernel
+
+end LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K12.C020F1

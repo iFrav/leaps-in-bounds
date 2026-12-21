@@ -1,0 +1,11 @@
+[
+  {"id": "book-ramsey-4-7-upper-22", "statementModule": "LeapsInBounds.Statements.BookRamsey",
+   "statement": "LeapsInBounds.BookRamsey.UpperBound", "args": [4, 7, 22],
+   "proofModule": "LeapsInBounds.Proofs.BookRamsey4722.Upper", "theorem": "LeapsInBounds.Proofs.BookRamsey4722.upper"},
+  {"id": "control-upper-21", "statementModule": "LeapsInBounds.Statements.BookRamsey",
+   "statement": "LeapsInBounds.BookRamsey.UpperBound", "args": [4, 7, 21],
+   "proofModule": "LeapsInBounds.Proofs.BookRamsey4722.Upper", "theorem": "LeapsInBounds.Proofs.BookRamsey4722.upper"},
+  {"id": "control-lower-22", "statementModule": "LeapsInBounds.Statements.BookRamsey",
+   "statement": "LeapsInBounds.BookRamsey.LowerBound", "args": [4, 7, 22],
+   "proofModule": "LeapsInBounds.Proofs.BookRamsey4722.Upper", "theorem": "LeapsInBounds.Proofs.BookRamsey4722.upper"}
+]

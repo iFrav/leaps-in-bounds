@@ -1,0 +1,22 @@
+module
+
+public import LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K08.C015
+
+@[expose] public section
+
+namespace LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K08.C015F1
+open LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk Rows LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K08.C015
+
+theorem p27_0_0 : starP (Pc.dat x27 pz27_0) (738127886112238022447762800680371, 900310227191266346684937126606975) = true := by decide +kernel
+theorem p27_0_1 : starP (Pc.dat x27 pz27_0) (753359348030938284353219009598899, 900310188809070116220785726646399) = true := by decide +kernel
+theorem p27_0_2 : starP (Pc.dat x27 pz27_0) (758410276373076579037643256667571, 900310227191266360195736008718463) = true := by decide +kernel
+theorem p27_3_0 : starP (Pc.dat x27 pz27_3) (923224695045302195042206348694963, 900310361670857542156808464296063) = true := by decide +kernel
+theorem p29_0_0 : starP (Pc.dat x29 pz29_0) (913160075684524411876033756042675, 900310313957087874294082899470463) = true := by decide +kernel
+theorem p29_0_1 : starP (Pc.dat x29 pz29_0) (913239303847186108302760059704755, 900310395823885647369662647748735) = true := by decide +kernel
+theorem p29_0_2 : starP (Pc.dat x29 pz29_0) (753436100237758472632784288783767, 900310188531040826661347787454591) = true := by decide +kernel
+theorem p29_0_3 : starP (Pc.dat x29 pz29_0) (834469179253814316345874363880755, 900310320959165544228628022782079) = true := by decide +kernel
+theorem p29_4_0 : starP (Pc.dat x29 pz29_4) (702633683640445834988632120008109, 900310200520856973862286627623039) = true := by decide +kernel
+theorem p29_9_0 : starP (Pc.dat x29 pz29_9) (943487067987903507594077999109589, 900310312098645951188739859398783) = true := by decide +kernel
+theorem p29_10_0 : starP (Pc.dat x29 pz29_10) (864892793659291821981795215643955, 900310320959202275666319334008959) = true := by decide +kernel
+
+end LeapsInBounds.Proofs.BookRamsey4722.Ten.Chunk.K08.C015F1
